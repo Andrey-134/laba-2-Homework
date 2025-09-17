@@ -14,5 +14,9 @@ class Program
         {
             Console.WriteLine("Ошибка: введено не число!");
         }
+        // задание 2 
+        Console.Write("Пароль: ");
+        Console.WriteLine(Console.ReadLine() == Console.ReadLine() ?
+            "Пароль принят" : "Пароль не принят"); 
     }
 }
