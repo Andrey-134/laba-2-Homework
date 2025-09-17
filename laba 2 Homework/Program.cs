@@ -73,5 +73,20 @@ class Program
                 break;
         }
         Console.WriteLine($"{num1} {operation} {num2} = {res}");
+        // задание 7
+        Console.WriteLine("Введите номер дня недели (1-7):");
+        int dayNumber = int.Parse(Console.ReadLine());
+
+        string dayName = dayNumber switch
+        {
+            1 => "Понедельник",
+            2 => "Вторник",
+            3 => "Среда",
+            4 => "Четверг",
+            5 => "Пятница",
+            6 => "Суббота",
+            7 => "Воскресенье",
+            _ => "Ошибка: введите число от 1 до 7!"
+        };
     }
 }
