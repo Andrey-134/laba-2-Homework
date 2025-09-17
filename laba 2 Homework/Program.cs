@@ -1,10 +1,18 @@
-﻿namespace laba_2_Homework
+﻿using System;
+// задание 1 
+class Program
 {
-    internal class Program
+    static void Main()
     {
-        static void Main(string[] args)
+        Console.Write("Введите число: ");
+        if (int.TryParse(Console.ReadLine(), out int number))
         {
-            Console.WriteLine("Hello, World!");
+            string result = number % 2 == 0 ? "чётное" : "нечётное";
+            Console.WriteLine($"число {number} {result}");
+        }
+        else
+        {
+            Console.WriteLine("Ошибка: введено не число!");
         }
     }
 }
