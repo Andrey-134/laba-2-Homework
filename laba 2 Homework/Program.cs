@@ -158,6 +158,20 @@ class Program
             _ => "неизвестно"
         };
         Console.WriteLine($"Тип боя: {type}");
+        // задание 12 
+        Console.Write("первое число: ");
+        int num1 = int.Parse(Console.ReadLine());
+        Console.Write("второе число: ");
+        int num2 = int.Parse(Console.ReadLine());
+        Console.Write("третье число: ");
+        int num3 = int.Parse(Console.ReadLine());
+
+        int sum = 0;
+
+        if (num1 > 0) sum += num1;
+        if (num2 > 0) sum += num2;
+        if (num3 > 0) sum += num3;
+        Console.WriteLine($"Сумма полож чисел: {sum}");
 
 
     }
