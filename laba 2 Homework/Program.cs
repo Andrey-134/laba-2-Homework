@@ -21,11 +21,11 @@ class Program
                 Console.WriteLine("Ошибка: введено не число!");
             }
             // задание 2 
-            Console.Write("Пароль: ");
+            Console.Write("пароль: ");
             Console.WriteLine(Console.ReadLine() == Console.ReadLine() ?
-                "Пароль принят" : "Пароль не принят");
+                "пароль принят" : "пароль не принят");
             // задание 3 
-            Console.WriteLine("Введите четырёхзначное число:");
+            Console.WriteLine("четырёхзначное число:");
             int number1 = int.Parse(Console.ReadLine());
             int dig1 = number / 1000;
             int dig2 = (number / 100) % 10;
@@ -40,20 +40,20 @@ class Program
                 Console.WriteLine("НЕТ");
             }
             // задание 4 
-            Console.Write("Введите возраст: ");
+            Console.Write("возраст:");
             Console.WriteLine(int.Parse(Console.ReadLine()) >= 18 ?
-                "Доступ разрешен" : "Доступ запрещен");
+                "доступ разрешен" : "доступ запрещен");
             // задание 5 
-            Console.WriteLine("Введите первое число:");
+            Console.WriteLine("первое число:");
             int a = int.Parse(Console.ReadLine());
-            Console.WriteLine("Введите второе число:");
+            Console.WriteLine("второе число:");
             int b = int.Parse(Console.ReadLine());
             int min = a < b ? a : b;
             Console.WriteLine($"Наименьшее число: {min}");
             // задание 6 
-            Console.WriteLine("Введите первое число:");
+            Console.WriteLine("первое число:");
             double num1 = double.Parse(Console.ReadLine());
-            Console.WriteLine("Введите второе число:");
+            Console.WriteLine("второе число:");
             double num2 = double.Parse(Console.ReadLine());
             Console.WriteLine("Введите операцию (+, -, *, /):");
             string operation = Console.ReadLine();
@@ -72,7 +72,7 @@ class Program
                 case "/":
                     if (num2 == 0)
                     {
-                        Console.WriteLine("Ошибка: деление на ноль!");
+                        Console.WriteLine("деление на ноль!");
                         return;
                     }
                     res = num1 / num2;
@@ -95,11 +95,11 @@ class Program
                 _ => "Ошибка: введите число от 1 до 7!"
             };
             // задание 8 
-            Console.WriteLine("Введите первое число:");
+            Console.WriteLine("первое число:");
             double num = double.Parse(Console.ReadLine());
-            Console.WriteLine("Введите второе число:");
+            Console.WriteLine(" второе число:");
             double num3 = double.Parse(Console.ReadLine());
-            Console.WriteLine("Введите операцию (+, -, *, /):");
+            Console.WriteLine("вёведите операцию (+, -, *, /):");
             string oper = Console.ReadLine();
             double resu = 0;
             switch (operation)
@@ -124,11 +124,11 @@ class Program
                     }
                     else
                     {
-                        Console.WriteLine("Ошибка: деление на ноль!");
+                        Console.WriteLine("деление на ноль");
                     }
                     break;
                 default:
-                    Console.WriteLine("Ошибка: неизвестная операция!");
+                    Console.WriteLine("Ошибка");
                     break;
             }
             // задание 9 
@@ -146,7 +146,19 @@ class Program
             Console.WriteLine($"Здоровье персонажа: {health}"); // ХП персонажа 
             TakeDamage(30); //Нанесение урона 
         }
+        // заданеи 11 
+        Console.Write("Класс WOW: ");
+        string a = Console.ReadLine().ToLower();
+
+        string type = a switch
+        {
+            "воин" or "разбойник" or "паладин" or "варвар" => "ближний бой",
+            "маг" or "охотник" or "жрец" => "дальний бой",
+            "друид" => "универсальный",
+            _ => "неизвестно"
+        };
+        Console.WriteLine($"Тип боя: {type}");
 
 
-        }
+    }
     }
