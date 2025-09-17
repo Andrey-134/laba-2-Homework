@@ -88,5 +88,44 @@ class Program
             7 => "Воскресенье",
             _ => "Ошибка: введите число от 1 до 7!"
         };
+        // задание 8 
+        Console.WriteLine("Введите первое число:");
+        double num = double.Parse(Console.ReadLine());
+        Console.WriteLine("Введите второе число:");
+        double num3 = double.Parse(Console.ReadLine());
+        Console.WriteLine("Введите операцию (+, -, *, /):");
+        string oper = Console.ReadLine();
+        double resu = 0;
+        switch (operation)
+        {
+            case "+":
+                resu = num1 + num2;
+                Console.WriteLine($"{num1} + {num2} = {resu}");
+                break;
+            case "-":
+                resu = num1 - num2;
+                Console.WriteLine($"{num1} - {num2} = {resu}");
+                break;
+            case "*":
+                resu = num1 * num2;
+                Console.WriteLine($"{num1} * {num2} = {resu}");
+                break;
+            case "/":
+                if (num2 != 0)
+                {
+                    resu = num1 / num2;
+                    Console.WriteLine($"{num1} / {num2} = {resu}");
+                }
+                else
+                {
+                    Console.WriteLine("Ошибка: деление на ноль!");
+                }
+                break;
+            default:
+                Console.WriteLine("Ошибка: неизвестная операция!");
+                break;
+        }
+        // задание 9 
+
     }
 }
