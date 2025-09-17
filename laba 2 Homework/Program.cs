@@ -172,6 +172,24 @@ class Program
         if (num2 > 0) sum += num2;
         if (num3 > 0) sum += num3;
         Console.WriteLine($"Сумма полож чисел: {sum}");
+        // задание 13 
+        Console.WriteLine("Вы — отважный искатель приключений, ваша задача - найти сокровища легендарного Dungeon Master'a. Вам требуется пройти через несколько комнат. Вы стоите перед выбором. Пройти в дверь с Драконом(A) или пойти по тёмному коридору(B). Что же вы выберете?");
+        int choice = int.Parse(Console.ReadLine());
+        string res = choice == 1 ? DragonPath() : DarkCPath();
+        Console.WriteLine(res);
+    }
+    static string DragonPath()
+    {
+        Console.WriteLine("Вам нужно ответить на загадку дракона! \nДракон: 'Кто не дышит, но живет; хоть не нужно — много пьет; и в жизни, и в смерти тело как лед.'");
+        Console.WriteLine("Ваш ответ: ");
+        string answer = Console.ReadLine().ToLower();
+        return answer == "рыба" ?
+    }
+    static string DarkCPath()
+    {
+        Console.WriteLine("Вы в темной комнате с двумя дверями. Выберите дверь A или B:");
+        int doorChoice = int.Parse(Console.ReadLine());
+        return doorChoice == 1 ? "Ты нашел сокровища Dungeon Master'a : ";
 
 
     }
