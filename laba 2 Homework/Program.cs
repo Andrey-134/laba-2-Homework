@@ -44,5 +44,34 @@ class Program
         int b = int.Parse(Console.ReadLine());
         int min = a < b ? a : b;
         Console.WriteLine($"Наименьшее число: {min}");
+        // задание 6 
+        Console.WriteLine("Введите первое число:");
+        double num1 = double.Parse(Console.ReadLine());
+        Console.WriteLine("Введите второе число:");
+        double num2 = double.Parse(Console.ReadLine());
+        Console.WriteLine("Введите операцию (+, -, *, /):");
+        string operation = Console.ReadLine();
+        double res = 0;
+        switch (operation)
+        {
+            case "+":
+                res = num1 + num2;
+                break;
+            case "-":
+                res = num1 - num2;
+                break;
+            case "*":
+                res = num1 * num2;
+                break;
+            case "/":
+                if (num2 == 0)
+                {
+                    Console.WriteLine("Ошибка: деление на ноль!");
+                    return;
+                }
+                res = num1 / num2;
+                break;
+        }
+        Console.WriteLine($"{num1} {operation} {num2} = {res}");
     }
 }
