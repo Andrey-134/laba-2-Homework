@@ -37,5 +37,12 @@ class Program
         Console.Write("Введите возраст: ");
         Console.WriteLine(int.Parse(Console.ReadLine()) >= 18 ?
             "Доступ разрешен" : "Доступ запрещен");
+        // задание 5 
+        Console.WriteLine("Введите первое число:");
+        int a = int.Parse(Console.ReadLine());
+        Console.WriteLine("Введите второе число:");
+        int b = int.Parse(Console.ReadLine());
+        int min = a < b ? a : b;
+        Console.WriteLine($"Наименьшее число: {min}");
     }
 }
