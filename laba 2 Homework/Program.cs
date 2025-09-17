@@ -33,5 +33,9 @@ class Program
         {
             Console.WriteLine("НЕТ");
         }
+        // задание 4 
+        Console.Write("Введите возраст: ");
+        Console.WriteLine(int.Parse(Console.ReadLine()) >= 18 ?
+            "Доступ разрешен" : "Доступ запрещен");
     }
 }
