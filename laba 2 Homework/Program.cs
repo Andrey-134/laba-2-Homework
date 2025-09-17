@@ -17,6 +17,21 @@ class Program
         // задание 2 
         Console.Write("Пароль: ");
         Console.WriteLine(Console.ReadLine() == Console.ReadLine() ?
-            "Пароль принят" : "Пароль не принят"); 
+            "Пароль принят" : "Пароль не принят");
+        // задание 3 
+        Console.WriteLine("Введите четырёхзначное число:");
+        int number1 = int.Parse(Console.ReadLine());
+        int dig1 = number / 1000;
+        int dig2 = (number / 100) % 10;
+        int dig3 = (number / 10) % 10;
+        int dig4 = number % 10;
+        if (dig1 + dig4 == dig2 - dig3)
+        {
+            Console.WriteLine("ДА");
+        }
+        else
+        {
+            Console.WriteLine("НЕТ");
+        }
     }
 }
