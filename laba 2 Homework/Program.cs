@@ -126,6 +126,16 @@ class Program
                 break;
         }
         // задание 9 
+        Console.WriteLine("Выберите уровень сложности (1-3): ");
+        int dif = int.Parse(Console.ReadLine());
+        Console.WriteLine(dif switch
+        {
+            1 => "Легкий",
+            2 => "Средний",
+            3 => "Сложный",
+            4 => " Такого режима нету "
+
+        });
 
     }
 }
